@@ -1,10 +1,11 @@
 interface MonogramLogoProps {
   variant?: 'light' | 'dark';
-  size?: 'sm' | 'md';
+  size?: 'sm' | 'md' | 'lg';
 }
 
 export function MonogramLogo({ variant = 'light', size = 'md' }: MonogramLogoProps) {
-  const boxSize = size === 'sm' ? 'h-11 w-11' : 'h-12 w-12';
+  const boxSize =
+    size === 'lg' ? 'h-20 w-20' : size === 'sm' ? 'h-11 w-11' : 'h-12 w-12';
   const bandFill = variant === 'light' ? '#F4F2EC' : '#142B2A';
 
   return (

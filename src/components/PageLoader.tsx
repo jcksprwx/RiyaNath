@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
-import { PROFILE } from '../data/profile';
+import { MonogramLogo } from './MonogramLogo';
 
 export function PageLoader() {
   const prefersReducedMotion = useReducedMotion();
@@ -28,16 +28,12 @@ export function PageLoader() {
           aria-hidden="true"
         >
           <motion.div
-            initial={{ opacity: 0, scale: 0.94 }}
+            initial={{ opacity: 0, scale: 0.92 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.4, ease: [0.22, 1, 0.36, 1] }}
             className="flex flex-col items-center gap-4"
           >
-            <div className="flex h-16 w-16 items-center justify-center border border-gold/70">
-              <span className="font-serif text-2xl font-medium tracking-[0.18em] text-gold">
-                {PROFILE.monogram}
-              </span>
-            </div>
+            <MonogramLogo variant="light" size="lg" />
             <motion.div
               initial={{ scaleX: 0 }}
               animate={{ scaleX: 1 }}
