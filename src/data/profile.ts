@@ -29,7 +29,7 @@ export const PROFILE = {
   whatsappHref: 'https://wa.me/919854077859',
   // Place Riya Nath's photograph at public/assets/riya-nath.jpg to display it automatically.
   portraitPath: 'assets/riya-nath.jpg',
-  portraitAlt: 'Portrait of Riya Nath, Advocate',
+  portraitAlt: 'Antique gold Scales of Justice and leather-bound law volumes representing Riya Nath, Advocate',
 } as const;
 
 export const NAV_ITEMS = [
