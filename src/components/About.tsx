@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { ABOUT_CONTENT } from '../data/profile';
+import { ABOUT_CONTENT, PROFILE } from '../data/profile';
 import { PortraitFrame } from './PortraitFrame';
 
 export function About() {
@@ -14,7 +14,11 @@ export function About() {
         <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-12 lg:gap-16">
           {/* Portrait Column */}
           <div className="mx-auto w-full max-w-xs sm:max-w-sm lg:col-span-5 lg:max-w-none">
-            <PortraitFrame variant="dark" />
+            <PortraitFrame
+              variant="dark"
+              imagePath={PROFILE.aboutImagePath}
+              imageAlt={PROFILE.aboutImageAlt}
+            />
           </div>
 
           {/* Text Column */}

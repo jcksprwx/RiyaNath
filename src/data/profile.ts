@@ -30,6 +30,8 @@ export const PROFILE = {
   // Place Riya Nath's photograph at public/assets/riya-nath.jpg to display it automatically.
   portraitPath: 'assets/riya-nath.jpg',
   portraitAlt: 'Antique gold Scales of Justice and leather-bound law volumes representing Riya Nath, Advocate',
+  aboutImagePath: 'assets/riya-nath-about.jpg',
+  aboutImageAlt: 'Handcrafted walnut and brass gavel with fountain pen and open law book on obsidian marble',
 } as const;
 
 export const NAV_ITEMS = [

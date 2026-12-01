@@ -6,18 +6,21 @@ interface PortraitFrameProps {
   variant?: 'dark' | 'light';
   className?: string;
   priority?: boolean;
+  imagePath?: string;
+  imageAlt?: string;
 }
 
 /**
- * Displays the portrait at `assets/riya-nath.jpg`.
+ * Displays the portrait or editorial artwork at `imagePath` (defaults to `assets/riya-nath.jpg`).
  * When the image file is not yet present, gracefully renders an editorial
- * architectural monogram placeholder that can be replaced simply by adding
- * `public/assets/riya-nath.jpg`.
+ * architectural monogram placeholder.
  */
 export function PortraitFrame({
   variant = 'dark',
   className = '',
   priority = false,
+  imagePath = PROFILE.portraitPath,
+  imageAlt = PROFILE.portraitAlt,
 }: PortraitFrameProps) {
   const [imageFailed, setImageFailed] = useState(false);
 
@@ -47,8 +50,8 @@ export function PortraitFrame({
       >
         {!imageFailed ? (
           <img
-            src={PROFILE.portraitPath}
-            alt={PROFILE.portraitAlt}
+            src={imagePath}
+            alt={imageAlt}
             loading={priority ? 'eager' : 'lazy'}
             decoding="async"
             onError={() => setImageFailed(true)}
