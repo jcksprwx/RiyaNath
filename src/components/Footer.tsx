@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { ArrowUp, Phone } from 'lucide-react';
+import { ArrowUp, Mail, Phone } from 'lucide-react';
 import { NAV_ITEMS, PROFILE } from '../data/profile';
 import { MonogramLogo } from './MonogramLogo';
 
@@ -26,13 +26,22 @@ export function Footer() {
               <p className="font-serif text-lg tracking-wide text-soft-white">
                 {PROFILE.fullName} — <span className="text-gold">{PROFILE.title}</span>
               </p>
-              <a
-                href={PROFILE.phoneHref}
-                className="mt-1 inline-flex items-center gap-2 text-xs tracking-[0.12em] text-soft-white/75 transition-colors hover:text-gold"
-              >
-                <Phone className="h-3 w-3 text-gold" aria-hidden="true" />
-                <span>{PROFILE.phoneDisplay}</span>
-              </a>
+              <div className="mt-1 flex flex-wrap items-center gap-x-5 gap-y-1">
+                <a
+                  href={PROFILE.phoneHref}
+                  className="inline-flex items-center gap-2 text-xs tracking-[0.12em] text-soft-white/75 transition-colors hover:text-gold"
+                >
+                  <Phone className="h-3 w-3 text-gold" aria-hidden="true" />
+                  <span>{PROFILE.phoneDisplay}</span>
+                </a>
+                <a
+                  href={PROFILE.emailHref}
+                  className="inline-flex items-center gap-2 text-xs tracking-[0.08em] text-soft-white/75 transition-colors hover:text-gold"
+                >
+                  <Mail className="h-3 w-3 text-gold" aria-hidden="true" />
+                  <span>{PROFILE.email}</span>
+                </a>
+              </div>
             </div>
           </div>
 
@@ -74,7 +83,12 @@ export function Footer() {
           <p>
             &copy; {currentYear} {PROFILE.fullName}. All rights reserved.
           </p>
-          <p className="tracking-wider text-gold/70">{PROFILE.website}</p>
+          <a
+            href={PROFILE.emailHref}
+            className="tracking-wider text-gold/80 transition-colors hover:text-gold"
+          >
+            {PROFILE.email}
+          </a>
         </div>
       </div>
     </footer>

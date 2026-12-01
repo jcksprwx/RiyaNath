@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { motion } from 'framer-motion';
-import { Check, Copy, ExternalLink, MapPin, MessageCircle, Phone } from 'lucide-react';
+import { Check, Copy, ExternalLink, Mail, MapPin, MessageCircle, Phone } from 'lucide-react';
 import { ADDRESSES, PROFILE } from '../data/profile';
 
 export function Contact() {
@@ -76,35 +76,50 @@ export function Contact() {
 
               <div className="my-7 h-px w-16 bg-gold/50" aria-hidden="true" />
 
-              <div className="space-y-2">
-                <p className="text-[11px] font-semibold tracking-[0.2em] text-gold/80 uppercase">
-                  Telephone &amp; WhatsApp
-                </p>
-                <div className="flex flex-wrap items-center gap-3">
+              <div className="space-y-6">
+                <div className="space-y-2">
+                  <p className="text-[11px] font-semibold tracking-[0.2em] text-gold/80 uppercase">
+                    Telephone &amp; WhatsApp
+                  </p>
+                  <div className="flex flex-wrap items-center gap-3">
+                    <a
+                      href={PROFILE.phoneHref}
+                      className="font-serif text-2xl tracking-wide text-soft-white transition-colors hover:text-gold sm:text-3xl"
+                    >
+                      {PROFILE.phoneDisplay}
+                    </a>
+                    <button
+                      type="button"
+                      onClick={handleCopyPhone}
+                      aria-label="Copy phone number"
+                      className="inline-flex min-h-[36px] items-center gap-1.5 border border-gold/35 px-3 py-1.5 text-[11px] font-medium tracking-[0.14em] text-gold uppercase transition-colors hover:border-gold hover:bg-gold/10 focus:outline-none focus-visible:ring-2 focus-visible:ring-gold"
+                    >
+                      {copied ? (
+                        <>
+                          <Check className="h-3.5 w-3.5" />
+                          <span>Copied</span>
+                        </>
+                      ) : (
+                        <>
+                          <Copy className="h-3.5 w-3.5" />
+                          <span>Copy</span>
+                        </>
+                      )}
+                    </button>
+                  </div>
+                </div>
+
+                <div className="space-y-1.5">
+                  <p className="text-[11px] font-semibold tracking-[0.2em] text-gold/80 uppercase">
+                    Email
+                  </p>
                   <a
-                    href={PROFILE.phoneHref}
-                    className="font-serif text-2xl tracking-wide text-soft-white transition-colors hover:text-gold sm:text-3xl"
+                    href={PROFILE.emailHref}
+                    className="inline-flex items-center gap-2.5 font-serif text-lg tracking-wide text-soft-white transition-colors hover:text-gold sm:text-xl"
                   >
-                    {PROFILE.phoneDisplay}
+                    <Mail className="h-4 w-4 shrink-0 text-gold" aria-hidden="true" />
+                    <span className="break-all">{PROFILE.email}</span>
                   </a>
-                  <button
-                    type="button"
-                    onClick={handleCopyPhone}
-                    aria-label="Copy phone number"
-                    className="inline-flex min-h-[36px] items-center gap-1.5 border border-gold/35 px-3 py-1.5 text-[11px] font-medium tracking-[0.14em] text-gold uppercase transition-colors hover:border-gold hover:bg-gold/10 focus:outline-none focus-visible:ring-2 focus-visible:ring-gold"
-                  >
-                    {copied ? (
-                      <>
-                        <Check className="h-3.5 w-3.5" />
-                        <span>Copied</span>
-                      </>
-                    ) : (
-                      <>
-                        <Copy className="h-3.5 w-3.5" />
-                        <span>Copy</span>
-                      </>
-                    )}
-                  </button>
                 </div>
               </div>
             </div>

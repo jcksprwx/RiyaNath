@@ -52,7 +52,7 @@ export function About() {
             </div>
 
             {/* Key Highlights */}
-            <div className="mt-10 grid grid-cols-1 gap-6 border-t border-gold/20 pt-8 sm:grid-cols-2">
+            <div className="mt-10 grid grid-cols-1 gap-6 border-t border-gold/20 pt-8 sm:grid-cols-3">
               {ABOUT_CONTENT.highlights.map((item) => (
                 <div key={item.label} className="border-l-2 border-gold pl-4">
                   <p className="text-[11px] font-semibold tracking-[0.2em] text-gold uppercase">

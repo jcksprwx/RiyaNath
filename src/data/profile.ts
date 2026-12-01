@@ -22,6 +22,8 @@ export const PROFILE = {
   monogram: 'RN',
   title: 'Advocate',
   website: 'riya.pages.dev',
+  email: 'itsmehriya@gmail.com',
+  emailHref: 'mailto:itsmehriya@gmail.com',
   phoneDisplay: '+91 9854077859',
   phoneHref: 'tel:+919854077859',
   whatsappHref: 'https://wa.me/919854077859',
@@ -52,9 +54,10 @@ export const ABOUT_CONTENT = {
   heading: 'About Riya Nath',
   paragraphs: [
     'Riya Nath is an Advocate with an interdisciplinary academic background in commerce, law and education. Her educational journey reflects a commitment to learning across multiple disciplines and building a broad foundation of knowledge.',
-    'This portfolio presents her academic qualifications, professional profile and contact information.',
+    'She has been working at Barpeta High Court for the last two years. This portfolio presents her academic qualifications, professional profile and contact information.',
   ],
   highlights: [
+    { label: 'Practice', value: 'Barpeta High Court (2 Years)' },
     { label: 'Disciplines', value: 'Commerce, Law & Education' },
     { label: 'Based In', value: 'Assam, India' },
   ],
