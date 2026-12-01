@@ -1,0 +1,151 @@
+@import "tailwindcss";
+
+@theme {
+  --color-forest: #142B2A;
+  --color-forest-dark: #0E1F1E;
+  --color-forest-light: #1D3B39;
+  --color-ivory: #F6F4EE;
+  --color-ivory-dark: #EBE7DC;
+  --color-gold: #C3A16B;
+  --color-gold-light: #D6BC8E;
+  --color-gold-dark: #A68550;
+  --color-charcoal: #1E2423;
+  --color-muted: #525B59;
+  --color-soft-white: #F4F2EC;
+
+  --font-serif: "Playfair Display", Georgia, Cambria, "Times New Roman", serif;
+  --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+    overflow-x: clip;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--color-ivory);
+    color: var(--color-charcoal);
+    overflow-x: clip;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-serif);
+  }
+}
+
+/* Subtle architectural grain/grid texture for editorial surfaces */
+.bg-editorial-grid {
+  background-image:
+    linear-gradient(to right, rgba(195, 161, 107, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(195, 161, 107, 0.06) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+.bg-editorial-grid-light {
+  background-image:
+    linear-gradient(to right, rgba(20, 43, 42, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(20, 43, 42, 0.04) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .animate-taraju-beam,
+  .animate-taraju-pan,
+  .animate-blindfold-lift,
+  .animate-eye-clarity,
+  .animate-crest-ring {
+    animation: none !important;
+    transform: none !important;
+    opacity: 1 !important;
+  }
+}
+
+/* Editorial Justice Emblem (Taraju & Unblindfolded Justitia) CSS Animations */
+@keyframes tarajuBeamSway {
+  0%, 100% {
+    transform: rotate(-3.5deg);
+  }
+  50% {
+    transform: rotate(3.5deg);
+  }
+}
+
+@keyframes tarajuPanCounter {
+  0%, 100% {
+    transform: rotate(3.5deg);
+  }
+  50% {
+    transform: rotate(-3.5deg);
+  }
+}
+
+@keyframes blindfoldLift {
+  0%, 12% {
+    transform: translateY(0px) scaleY(1);
+    opacity: 0.9;
+  }
+  42%, 82% {
+    transform: translateY(-13px) scaleY(0.75);
+    opacity: 0.15;
+  }
+  100% {
+    transform: translateY(0px) scaleY(1);
+    opacity: 0.9;
+  }
+}
+
+@keyframes eyeClarity {
+  0%, 15% {
+    opacity: 0.25;
+  }
+  42%, 82% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0.25;
+  }
+}
+
+@keyframes crestRingSpin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-taraju-beam {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: tarajuBeamSway 6.5s ease-in-out infinite;
+}
+
+.animate-taraju-pan {
+  transform-box: fill-box;
+  transform-origin: top center;
+  animation: tarajuPanCounter 6.5s ease-in-out infinite;
+}
+
+.animate-blindfold-lift {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: blindfoldLift 7s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+.animate-eye-clarity {
+  animation: eyeClarity 7s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+.animate-crest-ring {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: crestRingSpin 48s linear infinite;
+}
