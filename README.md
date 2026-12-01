@@ -76,28 +76,12 @@ To add Riya Nath's photograph:
 
 Repository: `https://github.com/jcksprwx/RiyaNath`
 
-This project includes an automatic GitHub Actions workflow at `.github/workflows/deploy.yml` that builds and deploys to Cloudflare Pages (`riya.pages.dev`) on every push to `main`.
+Cloudflare Pages is connected directly to the `main` branch of this GitHub repository, so **every push to `main` automatically triggers a new build and deployment**.
 
-### One-Time Setup to Link GitHub Actions to Cloudflare Pages
+### Cloudflare Pages Build Settings
 
-1. **Create the Cloudflare Pages Project (`riya`):**
-   - Log in to the [Cloudflare Dashboard](https://dash.cloudflare.com/) → **Workers & Pages** → **Create** → **Pages** → **Direct Upload** (or connect GitHub).
-   - Name the project **`riya`** so its default URL is **`https://riya.pages.dev`**.
-   - *(Note: If `riya.pages.dev` is already taken on Cloudflare, choose another available project name and update `--project-name=riya` in `.github/workflows/deploy.yml` to match.)*
-
-2. **Get your Cloudflare Account ID:**
-   - In the Cloudflare Dashboard, open **Workers & Pages** (or any domain overview) and copy your **Account ID** from the right sidebar.
-
-3. **Create a Cloudflare API Token:**
-   - Go to **My Profile** → **API Tokens** → **Create Token** → **Create Custom Token**.
-   - Grant permission: **Account** → **Cloudflare Pages** → **Edit**.
-   - Copy the generated token.
-
-4. **Add Secrets to GitHub (`jcksprwx/RiyaNath`):**
-   - Open `https://github.com/jcksprwx/RiyaNath/settings/secrets/actions`.
-   - Add two **Repository secrets**:
-     - `CLOUDFLARE_API_TOKEN` = your Cloudflare API token
-     - `CLOUDFLARE_ACCOUNT_ID` = your Cloudflare Account ID
-
-5. **Done!**
-   - Every push to `main` (or manual run under the **Actions** tab) will automatically run `npm ci`, `npm run build`, and publish `dist/` to Cloudflare Pages.
+- **Production branch:** `main`
+- **Framework preset:** `None`
+- **Build command:** `npm run build`
+- **Build output directory:** `dist`
+- **Environment variables:** None required
