@@ -5,7 +5,7 @@ export function Qualifications() {
   return (
     <section
       id="qualifications"
-      className="relative overflow-hidden border-y border-forest/10 bg-ivory-dark/45 py-20 text-charcoal sm:py-24 lg:py-32"
+      className="relative overflow-hidden border-y border-gold/15 bg-ivory-dark/70 py-20 text-charcoal sm:py-24 lg:py-32"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-10">
         {/* Section Header */}
@@ -22,7 +22,7 @@ export function Qualifications() {
               Educational Background
             </span>
           </div>
-          <h2 className="font-serif text-3xl leading-tight font-normal text-forest sm:text-4xl lg:text-5xl">
+          <h2 className="font-serif text-3xl leading-tight font-normal text-soft-white sm:text-4xl lg:text-5xl">
             Academic Excellence
           </h2>
           <p className="mt-4 text-base leading-relaxed text-muted sm:text-lg">
@@ -44,7 +44,7 @@ export function Qualifications() {
                 ease: [0.22, 1, 0.36, 1],
               }}
               whileHover={{ y: -4 }}
-              className="group relative flex flex-col justify-between border border-forest/15 bg-ivory p-7 transition-colors duration-300 hover:border-gold sm:p-9"
+              className="group relative flex flex-col justify-between border border-gold/20 bg-ivory p-7 transition-colors duration-300 hover:border-gold sm:p-9"
             >
               {/* Animated gold top accent on hover */}
               <span
@@ -54,10 +54,10 @@ export function Qualifications() {
 
               <div className="flex items-start justify-between gap-4">
                 <div>
-                  <span className="inline-block text-[11px] font-semibold tracking-[0.22em] text-gold-dark uppercase">
+                  <span className="inline-block text-[11px] font-semibold tracking-[0.22em] text-gold uppercase">
                     {qual.discipline}
                   </span>
-                  <h3 className="mt-2 font-serif text-3xl font-medium tracking-tight text-forest sm:text-4xl">
+                  <h3 className="mt-2 font-serif text-3xl font-medium tracking-tight text-soft-white sm:text-4xl">
                     {qual.degree}
                   </h3>
                 </div>
@@ -66,7 +66,7 @@ export function Qualifications() {
                 </span>
               </div>
 
-              <div className="mt-8 border-t border-forest/10 pt-5">
+              <div className="mt-8 border-t border-gold/15 pt-5">
                 <p className="text-base font-medium text-charcoal sm:text-lg">
                   {qual.fullTitle}
                 </p>

@@ -24,7 +24,7 @@ export function ProfessionalProfile() {
               </span>
             </div>
 
-            <h2 className="font-serif text-3xl leading-tight font-normal text-forest sm:text-4xl lg:text-5xl">
+            <h2 className="font-serif text-3xl leading-tight font-normal text-soft-white sm:text-4xl lg:text-5xl">
               {PROFESSIONAL_PROFILE_CONTENT.heading}
             </h2>
 
@@ -41,7 +41,7 @@ export function ProfessionalProfile() {
 
           {/* Right Editorial List Column */}
           <div className="lg:col-span-7">
-            <div className="divide-y divide-forest/15 border-y border-forest/15">
+            <div className="divide-y divide-gold/15 border-y border-gold/15">
               {PROFESSIONAL_PROFILE_CONTENT.categories.map((item, index) => (
                 <motion.div
                   key={item.title}
@@ -56,11 +56,11 @@ export function ProfessionalProfile() {
                   className="group py-6 transition-colors duration-300 sm:py-7"
                 >
                   <div className="flex items-start gap-5 sm:gap-7">
-                    <span className="mt-1 font-serif text-lg text-gold-dark transition-colors duration-300 group-hover:text-gold sm:text-xl">
+                    <span className="mt-1 font-serif text-lg text-gold transition-colors duration-300 group-hover:text-gold-light sm:text-xl">
                       {item.number}
                     </span>
                     <div className="min-w-0 flex-1">
-                      <h3 className="font-serif text-xl font-medium text-forest transition-colors duration-300 group-hover:text-gold-dark sm:text-2xl">
+                      <h3 className="font-serif text-xl font-medium text-soft-white transition-colors duration-300 group-hover:text-gold sm:text-2xl">
                         {item.title}
                       </h3>
                       <p className="mt-2 text-sm leading-relaxed text-muted sm:text-base">

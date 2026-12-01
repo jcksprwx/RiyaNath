@@ -14,7 +14,7 @@ export function About() {
         <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-12 lg:gap-16">
           {/* Portrait Column */}
           <div className="mx-auto w-full max-w-xs sm:max-w-sm lg:col-span-5 lg:max-w-none">
-            <PortraitFrame variant="light" />
+            <PortraitFrame variant="dark" />
           </div>
 
           {/* Text Column */}
@@ -32,7 +32,7 @@ export function About() {
               </span>
             </div>
 
-            <h2 className="font-serif text-3xl leading-tight font-normal text-forest sm:text-4xl lg:text-5xl">
+            <h2 className="font-serif text-3xl leading-tight font-normal text-soft-white sm:text-4xl lg:text-5xl">
               {ABOUT_CONTENT.heading}
             </h2>
 
@@ -52,13 +52,13 @@ export function About() {
             </div>
 
             {/* Key Highlights */}
-            <div className="mt-10 grid grid-cols-1 gap-6 border-t border-forest/15 pt-8 sm:grid-cols-2">
+            <div className="mt-10 grid grid-cols-1 gap-6 border-t border-gold/20 pt-8 sm:grid-cols-2">
               {ABOUT_CONTENT.highlights.map((item) => (
                 <div key={item.label} className="border-l-2 border-gold pl-4">
-                  <p className="text-[11px] font-semibold tracking-[0.2em] text-gold-dark uppercase">
+                  <p className="text-[11px] font-semibold tracking-[0.2em] text-gold uppercase">
                     {item.label}
                   </p>
-                  <p className="mt-1.5 font-serif text-lg text-forest">{item.value}</p>
+                  <p className="mt-1.5 font-serif text-lg text-soft-white">{item.value}</p>
                 </div>
               ))}
             </div>

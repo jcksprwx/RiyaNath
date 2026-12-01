@@ -42,7 +42,7 @@ export function JusticeEmblem() {
           {/* Head / Face contour */}
           <path
             d="M46 27C46 21.5 50 18 55 18C60 18 64 21.5 64 27C64 33 60 37.5 55 37.5C50 37.5 46 33 46 27Z"
-            fill="#0E1F1E"
+            fill="#050506"
             stroke="currentColor"
             strokeWidth="1.1"
           />
@@ -80,7 +80,7 @@ export function JusticeEmblem() {
         <g className="animate-taraju-beam">
           {/* Beam */}
           <path d="M22 43H88" stroke="currentColor" strokeWidth="1.3" strokeLinecap="round" />
-          <circle cx="55" cy="43" r="2" fill="#0E1F1E" stroke="currentColor" strokeWidth="1.1" />
+          <circle cx="55" cy="43" r="2" fill="#050506" stroke="currentColor" strokeWidth="1.1" />
 
           {/* Left Scale Pan (counter-rotated to hang true) */}
           <g className="animate-taraju-pan">
