@@ -79,16 +79,10 @@ export function Footer() {
           </motion.button>
         </div>
 
-        <div className="mt-10 flex flex-col items-start justify-between gap-3 border-t border-gold/15 pt-7 text-xs text-soft-white/55 sm:flex-row sm:items-center">
+        <div className="mt-10 border-t border-gold/15 pt-7 text-xs text-soft-white/55">
           <p>
             &copy; {currentYear} {PROFILE.fullName}. All rights reserved.
           </p>
-          <a
-            href={PROFILE.emailHref}
-            className="tracking-wider text-gold/80 transition-colors hover:text-gold"
-          >
-            {PROFILE.email}
-          </a>
         </div>
       </div>
     </footer>
