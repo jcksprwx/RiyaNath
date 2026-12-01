@@ -16,7 +16,7 @@ export function Footer() {
   };
 
   return (
-    <footer className="border-t border-gold/20 bg-forest-dark py-12 text-soft-white sm:py-14">
+    <footer className="border-t border-gold/20 bg-forest-dark/90 py-12 text-soft-white sm:py-14">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-10">
         <div className="flex flex-col justify-between gap-10 md:flex-row md:items-center">
           {/* Brand */}

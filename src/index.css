@@ -64,11 +64,39 @@
   .animate-crest-ring,
   .animate-crest-ring-reverse,
   .animate-emblem-glow,
-  .animate-gold-shimmer {
+  .animate-gold-shimmer,
+  .animate-aurora-orb {
     animation: none !important;
     transform: none !important;
     opacity: 1 !important;
   }
+}
+
+/* Fixed Obsidian Architectural Grid with Radial Mask */
+.bg-obsidian-grid {
+  background-image:
+    linear-gradient(to right, rgba(195, 161, 107, 0.055) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(195, 161, 107, 0.055) 1px, transparent 1px);
+  background-size: 64px 64px;
+  -webkit-mask-image: radial-gradient(ellipse 85% 65% at 50% 20%, #000 35%, transparent 100%);
+  mask-image: radial-gradient(ellipse 85% 65% at 50% 20%, #000 35%, transparent 100%);
+}
+
+@keyframes auroraOrbFloat {
+  0% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(42px, -32px, 0) scale(1.09);
+  }
+  100% {
+    transform: translate3d(-32px, 36px, 0) scale(0.94);
+  }
+}
+
+.animate-aurora-orb {
+  will-change: transform;
+  animation: auroraOrbFloat 20s ease-in-out infinite alternate;
 }
 
 /* Editorial Justice Emblem (Taraju & Unblindfolded Justitia) CSS Animations */

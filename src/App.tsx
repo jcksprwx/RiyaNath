@@ -1,5 +1,6 @@
 import { MotionConfig } from 'framer-motion';
 import { About } from './components/About';
+import { AmbientBackdrop } from './components/AmbientBackdrop';
 import { Contact } from './components/Contact';
 import { Footer } from './components/Footer';
 import { Hero } from './components/Hero';
@@ -11,7 +12,8 @@ import { Qualifications } from './components/Qualifications';
 export function App() {
   return (
     <MotionConfig reducedMotion="user">
-      <div className="min-h-screen bg-ivory text-charcoal">
+      <div className="relative min-h-screen bg-[#050506] text-charcoal">
+        <AmbientBackdrop />
         <PageLoader />
         <a
           href="#main-content"
@@ -20,14 +22,16 @@ export function App() {
           Skip to main content
         </a>
         <Navbar />
-        <main id="main-content">
+        <main id="main-content" className="relative z-10">
           <Hero />
           <About />
           <Qualifications />
           <ProfessionalProfile />
           <Contact />
         </main>
-        <Footer />
+        <div className="relative z-10">
+          <Footer />
+        </div>
       </div>
     </MotionConfig>
   );

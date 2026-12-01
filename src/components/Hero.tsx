@@ -1,6 +1,7 @@
 import { motion, useReducedMotion } from 'framer-motion';
 import { ArrowDownRight, Phone } from 'lucide-react';
 import { HERO_CONTENT } from '../data/profile';
+import { ConstellationCanvas } from './ConstellationCanvas';
 import { JusticeEmblem } from './JusticeEmblem';
 import { PortraitFrame } from './PortraitFrame';
 
@@ -15,10 +16,10 @@ export function Hero() {
   return (
     <section
       id="home"
-      className="relative flex min-h-screen items-center overflow-hidden bg-forest pt-24 pb-16 text-soft-white sm:pt-28 sm:pb-20 lg:pt-24 lg:pb-16"
+      className="relative flex min-h-screen items-center overflow-hidden bg-transparent pt-24 pb-16 text-soft-white sm:pt-28 sm:pb-20 lg:pt-24 lg:pb-16"
     >
-      {/* Subtle architectural grid & ambient glow */}
-      <div className="bg-editorial-grid pointer-events-none absolute inset-0 opacity-70" aria-hidden="true" />
+      {/* Interactive Constellation Particle Network */}
+      <ConstellationCanvas />
       <motion.div
         aria-hidden="true"
         animate={

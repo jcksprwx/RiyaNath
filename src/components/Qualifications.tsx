@@ -5,7 +5,7 @@ export function Qualifications() {
   return (
     <section
       id="qualifications"
-      className="relative overflow-hidden border-y border-gold/15 bg-ivory-dark/70 py-20 text-charcoal sm:py-24 lg:py-32"
+      className="relative overflow-hidden border-y border-gold/15 bg-ivory-dark/55 py-20 text-charcoal sm:py-24 lg:py-32"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-10">
         {/* Section Header */}

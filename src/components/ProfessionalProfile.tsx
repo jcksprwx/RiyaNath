@@ -5,7 +5,7 @@ export function ProfessionalProfile() {
   return (
     <section
       id="professional-profile"
-      className="relative overflow-hidden bg-ivory py-20 text-charcoal sm:py-24 lg:py-32"
+      className="relative overflow-hidden bg-ivory/75 py-20 text-charcoal sm:py-24 lg:py-32"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-10">
         <div className="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:gap-16">

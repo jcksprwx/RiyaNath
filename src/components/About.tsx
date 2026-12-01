@@ -6,7 +6,7 @@ export function About() {
   return (
     <section
       id="about"
-      className="relative overflow-hidden bg-ivory py-20 text-charcoal sm:py-24 lg:py-32"
+      className="relative overflow-hidden bg-ivory/75 py-20 text-charcoal sm:py-24 lg:py-32"
     >
       <div className="bg-editorial-grid-light pointer-events-none absolute inset-0 opacity-60" aria-hidden="true" />
 

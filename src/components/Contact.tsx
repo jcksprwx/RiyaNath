@@ -30,7 +30,7 @@ export function Contact() {
   return (
     <section
       id="contact"
-      className="relative overflow-hidden bg-forest py-20 text-soft-white sm:py-24 lg:py-32"
+      className="relative overflow-hidden bg-forest/75 py-20 text-soft-white sm:py-24 lg:py-32"
     >
       <div className="bg-editorial-grid pointer-events-none absolute inset-0 opacity-65" aria-hidden="true" />
 
