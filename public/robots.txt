@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://riya.pages.dev/sitemap.xml
+Sitemap: https://riyanath.pages.dev/sitemap.xml

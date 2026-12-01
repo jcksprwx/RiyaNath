@@ -21,7 +21,7 @@ export const PROFILE = {
   fullName: 'Riya Nath',
   monogram: 'RN',
   title: 'Advocate',
-  website: 'riya.pages.dev',
+  website: 'riyanath.pages.dev',
   email: 'itsmehriya@gmail.com',
   emailHref: 'mailto:itsmehriya@gmail.com',
   phoneDisplay: '+91 9854077859',

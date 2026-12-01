@@ -2,7 +2,7 @@
 
 A modern, editorial-style portfolio website for **Riya Nath, Advocate**, built with React, Vite, TypeScript, Tailwind CSS, Framer Motion, and Lucide React.
 
-Live URL target: `https://riya.pages.dev`
+Live URL target: `https://riyanath.pages.dev`
 
 ## Tech Stack
 
